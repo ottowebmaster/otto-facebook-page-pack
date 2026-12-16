@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-9-0b0b0b" alt="9 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.5-0b0b0b" alt="version 0.1.5">
+  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Ask what gets comments and shares on your Page.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
-  <img src="assets/result-light.webp" alt="Demo Page review for Maria's bakery: counter photos at 1,200 views marked more, weekend offers at 280 marked less, one loaf post to make this week">
+  <img src="assets/result-light.webp" alt="Demo Page review for Maria's bakery: counter photos at 12,300 views marked more, weekend offers at 2,740 marked less, one loaf post to make this week">
 </picture>
 
 A month of posts comes back as a table you approve.
