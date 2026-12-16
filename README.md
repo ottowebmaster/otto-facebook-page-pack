@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto Facebook Page pack: see what gets comments on your Page, then write the month" width="100%">
 </p>
 
-<h3 align="center">See what gets comments on your Page, then write the next month of posts.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">See what gets comments on your Page, then write the next month of posts.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-9-0b0b0b" alt="9 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.4-0b0b0b" alt="version 0.1.4">
+  <img src="https://img.shields.io/badge/version-0.1.5-0b0b0b" alt="version 0.1.5">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** A quiet Page is judged by post type, not by pretending one post is a pattern. Names from reviews are used only when you say the reviewer agreed.
 - **What you get:** One post to make this week, then a 12-row month you can copy onto the Page.
 - **Start:** Connect the Page, then paste prompt 1 in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask what gets comments and shares on your Page.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo Page review for Maria's bakery: counter photos at 1,200 views marked more, weekend offers at 280 marked less, one loaf post to make this week">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo Page review for Maria's bakery: counter photos at 1,200 views marked more, weekend offers at 280 marked less, one loaf post to make this week">
 </picture>
 
 A month of posts comes back as a table you approve.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo month plan for Maria's bakery: a loaf post, a review that needs permission, and a question about which week to keep">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo month plan for Maria's bakery: a loaf post, a review that needs permission, and a question about which week to keep">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
@@ -96,6 +97,8 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 | 4. Turn my Google reviews into posts | five posts from reviews, and which names need a yes first. |
 | 5. An event or offer post | the post, a day-before reminder, and a cover line. |
 | 6. Connect my Instagram too | whether this Page's Instagram can connect, and the one fix if it can't. |
+
+Don't see your Instagram in Otto? The three-step fix is in the [Start Here pack's FAQ](https://github.com/ottowebmaster/otto-start-here-pack#faq).
 
 ## Good to know
 
