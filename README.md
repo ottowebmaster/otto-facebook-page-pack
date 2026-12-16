@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-9-0b0b0b" alt="9 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
+  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
 </p>
 
 ---
@@ -112,7 +112,7 @@ Don't see your Instagram in Otto? The three-step fix is in the [Start Here pack'
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The Page review reads the Page you connected. If comments can't be read, the reply prompt stops.
+Yes. The Page review reads the Page you connected. If comments can't be read, the reply prompt stops. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -133,6 +133,42 @@ It drafts the post and tells you which names need a yes before you use them.
 The prompt asks which Page before any numbers.
 </details>
 
+<details>
+<summary><b>What can Otto see on my Facebook Page?</b></summary>
+
+Only the Page you connected and picked: your posts with their views and comments, where Facebook returns them. Google reviews are read only if your Business Profile is connected too.
+</details>
+
+<details>
+<summary><b>My Page is quiet. Will it still work?</b></summary>
+
+Yes. When there are too few posts to judge a single post, it judges by post type. With no past posts, it writes from a one-line description of your business.
+</details>
+
+<details>
+<summary><b>Can I add my Instagram too?</b></summary>
+
+Prompt 6 checks whether the Instagram account linked to this Page can connect. It has to be a Business or Creator account linked to the Page; if it isn't, you get the steps and the link.
+</details>
+
+<details>
+<summary><b>Will it reply to comments for me?</b></summary>
+
+It drafts replies to questions and to people who might buy, and sends nothing. Replying through Otto is Otto Pro; on other plans you copy the replies yourself.
+</details>
+
+<details>
+<summary><b>Is the Facebook Page pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
